@@ -1,0 +1,45 @@
+Charity-Shop
+
+The items of a charity shop, from the donation to the sale.
+
+Charity::Shop keeps every item given to one charity shop. An item is donated,
+given a signed tag, and scanned from place to place until it is sold or goes
+to the rag merchant. A shop lives in a directory, every process that opens
+the directory sees the same shop, and every change is written to a log and
+synced to disk before the caller is told yes.
+
+It needs nothing beyond perl and a C compiler.
+
+
+INSTALLATION
+
+To install this module, run the following commands:
+
+	perl Makefile.PL
+	make
+	make test
+	make install
+
+SUPPORT AND DOCUMENTATION
+
+After installing, you can find documentation for this module with the
+perldoc command.
+
+    perldoc Charity::Shop
+
+You can also look for information at:
+
+    RT, CPAN's request tracker (report bugs here)
+        https://rt.cpan.org/NoAuth/Bugs.html?Dist=Charity-Shop
+
+    Search CPAN
+        https://metacpan.org/release/Charity-Shop
+
+
+LICENSE AND COPYRIGHT
+
+This software is Copyright (c) 2026 by LNATION <email@lnation.org>.
+
+This is free software, licensed under:
+
+  The MIT License
